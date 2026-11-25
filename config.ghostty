@@ -1,0 +1,83 @@
+# ══════════ ВИД ══════════
+
+# авто-смена: theme = light:Catppuccin Latte,dark:Catppuccin Mocha
+theme = Catppuccin Mocha
+font-size = 22
+
+# отступы от краёв, текст по центру
+window-padding-x = 12
+window-padding-y = 8
+window-padding-balance = true
+
+# вкладки в заголовке, без иконки папки
+macos-titlebar-style = tabs
+macos-titlebar-proxy-icon = hidden
+
+# прозрачность и размытие
+background-opacity = 1
+# background-blur = 20
+
+# неактивные сплиты тусклее
+unfocused-split-opacity = 0.85
+
+# ══════════ КУРСОР ══════════
+
+# тонкая палочка, без мигания
+cursor-style = bar
+cursor-style-blink = false
+adjust-cursor-thickness = 2
+adjust-cursor-height = -10%
+cursor-opacity = 0.8
+
+# ══════════ ТЕКСТ ══════════
+
+# +1px между буквами, +10% между строками
+adjust-cell-width = 1
+adjust-cell-height = 10%
+
+# жирнее обводка букв
+font-thicken = true
+font-thicken-strength = 60
+
+# мин. контраст текста и фона
+minimum-contrast = 3
+
+# яркость приглушённого текста (по умолч. 0.5)
+faint-opacity = 0.7
+
+# без лигатур
+# font-feature = -calt
+
+# ══════════ УДОБСТВО ══════════
+
+mouse-hide-while-typing = true
+
+# закрывать вкладки без подтверждения
+confirm-close-surface = false
+
+# сколько можно вернуть закрытую вкладку (Cmd+Z)
+undo-timeout = 25s
+
+# системные уведомления (Claude Code и др.)
+desktop-notifications = true
+
+# левый Option = Alt
+macos-option-as-alt = left
+
+# восстанавливать окна, вкладки, сплиты
+window-save-state = always
+
+# без плашки размера при ресайзе
+resize-overlay = never
+
+# буфер прокрутки на вкладку
+scrollback-limit-bytes = 300000000
+
+# ══════════ ШОРТКАТЫ НА ЛЮБОЙ РАСКЛАДКЕ ══════════
+
+# физические клавиши: работают и на русской раскладке
+keybind = super+key_c=copy_to_clipboard:mixed
+keybind = super+key_v=paste_from_clipboard
+keybind = super+key_a=select_all
+keybind = super+key_k=clear_screen
+keybind = super+key_f=start_search

@@ -1,0 +1,148 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Смена цветов: поменяй имя палитры (tokyo_night, catppuccin_mocha, gruvbox, nord)
+palette = "catppuccin_mocha"
+
+format = """
+[░▒▓](c1)\
+$os\
+[](bg:c2 fg:c1)\
+$directory\
+[](fg:c2 bg:c3)\
+$git_branch\
+$git_metrics\
+[ ](fg:c3)\
+$git_status\
+$cmd_duration\
+\n$jobs$character"""
+
+[directory]
+style = "fg:dir_fg bg:c2"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
+
+[git_branch]
+symbol = ""
+style = "bg:c3"
+format = '[[ $symbol $branch ](fg:accent bg:c3)]($style)'
+
+[git_status]
+style = "bg:c3"
+format = '([](fg:c4)[$all_status$ahead_behind](fg:status_fg bg:c4)[](fg:c4) )'
+
+[jj_bookmark]
+symbol = ""
+style = "bg:c3"
+format = '[[ $symbol $bookmark(@$remote)$diverged( \\(+$overflow_count others\\)) ](fg:accent bg:c3)]($style)'
+
+[jj_status]
+style = "bg:c3"
+format = '[[($all )](fg:accent bg:c3)]($style)'
+
+[git_metrics]
+disabled = false
+added_style = "fg:green bg:c3"
+deleted_style = "fg:red bg:c3"
+format = '([+$added ]($added_style))([-$deleted ]($deleted_style))'
+
+[jobs]
+symbol = "✦"
+number_threshold = 1 # показывать число уже с одной программы
+style = "bold fg:status_fg"
+format = '[$symbol$number ]($style)'
+
+[cmd_duration]
+min_time = 2000 # показывать, если команда шла дольше 2 с
+style = "bg:c4"
+format = '[](fg:c4)[ $duration](fg:dur_fg bg:c4)[](fg:c4) '
+
+[os]
+style = "bg:c1 fg:os_fg"
+format = "[ $symbol ]($style)"
+disabled = false
+
+[os.symbols]
+Windows = "󰍲"
+Ubuntu = "󰕈"
+SUSE = ""
+Raspbian = "󰐿"
+Mint = "󰣭"
+Macos = "󰀵"
+Manjaro = ""
+Linux = "󰌽"
+Gentoo = "󰣨"
+Fedora = "󰣛"
+Alpine = ""
+Amazon = ""
+Android = ""
+AOSC = ""
+Arch = "󰣇"
+Artix = "󰣇"
+EndeavourOS = ""
+CentOS = ""
+Debian = "󰣚"
+Redhat = "󱄛"
+RedHatEnterprise = "󱄛"
+Pop = ""
+
+# ══════════ ПАЛИТРЫ ══════════
+# c1 — значок ОС, c2 — папка, c3 — git, c4 — время команды
+
+[palettes.tokyo_night]
+status_fg = "#e0af68"
+c1 = "#a3aed2"
+c2 = "#769ff0"
+c3 = "#394260"
+c4 = "#212736"
+accent = "#769ff0"
+os_fg = "#090c0c"
+dir_fg = "#e3e5e5"
+dur_fg = "#a0a9cb"
+green = "#9ece6a"
+red = "#f7768e"
+
+[palettes.catppuccin_mocha]
+status_fg = "#f9e2af"
+c1 = "#cba6f7"
+c2 = "#89b4fa"
+c3 = "#45475a"
+c4 = "#313244"
+accent = "#89b4fa"
+os_fg = "#11111b"
+dir_fg = "#11111b"
+dur_fg = "#a6adc8"
+green = "#a6e3a1"
+red = "#f38ba8"
+
+[palettes.gruvbox]
+status_fg = "#fabd2f"
+c1 = "#d79921"
+c2 = "#458588"
+c3 = "#504945"
+c4 = "#3c3836"
+accent = "#83a598"
+os_fg = "#282828"
+dir_fg = "#fbf1c7"
+dur_fg = "#bdae93"
+green = "#b8bb26"
+red = "#fb4934"
+
+[palettes.nord]
+status_fg = "#ebcb8b"
+c1 = "#d8dee9"
+c2 = "#5e81ac"
+c3 = "#434c5e"
+c4 = "#3b4252"
+accent = "#88c0d0"
+os_fg = "#2e3440"
+dir_fg = "#eceff4"
+dur_fg = "#d8dee9"
+green = "#a3be8c"
+red = "#bf616a"
