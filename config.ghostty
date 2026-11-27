@@ -9,8 +9,9 @@ window-padding-x = 12
 window-padding-y = 8
 window-padding-balance = true
 
-# вкладки в заголовке, без иконки папки
-macos-titlebar-style = tabs
+# заголовок отдельно от вкладок, без иконки папки
+# тест: было tabs — окно не тянулось за название вкладки
+macos-titlebar-style = transparent
 macos-titlebar-proxy-icon = hidden
 
 # прозрачность и размытие
